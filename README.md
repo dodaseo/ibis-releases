@@ -34,11 +34,8 @@ Windows 10·11용이며 개인·학술·연구·교육 목적으로 무료입니
 ### 찾기
 
 - **국내외 학술 DB 를 한 번에** — KCI · ScienceON · 국립중앙도서관, OpenAlex · Crossref · ERIC · arXiv · Semantic Scholar · PubMed. 키를 발급받을 필요가 없습니다.
-- **질문으로 찾기** — 연구 질의를 문장으로 넣으면 모은 후보를 AI 가 채점해 관련도 순으로 보여 줍니다. 문장 안에 적은 기간·유형·저자·학술지 조건도 검색에 씁니다.
 - **법·정책 자료와 통계** — 법령·판례·정책자료·법률안·회의록, KOSIS 통계표. 통계표는 수치를 표로 읽고 캡션·출처와 함께 원고에 옮깁니다.
 - DOI·ISBN·기사 주소 한 줄로 서지를 만들고, RIS·BibTeX·CSL-JSON·EndNote(.enw)·RefWorks 파일을 가져옵니다.
-
-![질문으로 찾기 — 관련도 순위로 정렬된 결과](docs/images/ask.png)
 
 ### 본문에 인용하기
 

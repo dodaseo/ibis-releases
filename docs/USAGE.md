@@ -16,7 +16,7 @@
 
 ## [3. 문헌 검색·수집](usage/03-search.md)
 
-[질문으로 찾기](usage/03-search.md#31-질문으로-찾기) · [검색 소스](usage/03-search.md#32-검색-소스) · [통계(KOSIS) — 표 찾기 · 수치 보기 · 데이터세트로 인용](usage/03-search.md#32-1-통계kosis--표-찾기--수치-보기--데이터세트로-인용) · [여러 DB 를 한 번에(병렬 + 중복 병합)](usage/03-search.md#33-여러-db-를-한-번에병렬--중복-병합) · [DOI 즉시 서지화](usage/03-search.md#34-doi-즉시-서지화) · [ISBN으로 단행본 추가](usage/03-search.md#35-isbn으로-단행본-추가) · [고급 검색(다중 조건)](usage/03-search.md#36-고급-검색다중-조건) · [페이지네이션](usage/03-search.md#37-페이지네이션) · [내 서지 전문검색(FTS)](usage/03-search.md#38-내-서지-전문검색fts) · [검색 결과에서 더 하는 일](usage/03-search.md#39-검색-결과에서-더-하는-일) · [검색 결과 → 내 서지/컬렉션 보관](usage/03-search.md#310-검색-결과--내-서지컬렉션-보관) · [파일 가져오기](usage/03-search.md#311-파일-가져오기) · [탐색기에서 파일 드래그로 추가](usage/03-search.md#312-탐색기에서-파일-드래그로-추가) · [인용문 붙여넣기 파싱](usage/03-search.md#313-인용문-붙여넣기-파싱) · [내보내기](usage/03-search.md#314-내보내기)
+[찾기 줄](usage/03-search.md#31-찾기-줄) · [검색 소스](usage/03-search.md#32-검색-소스) · [통계(KOSIS) — 표 찾기 · 수치 보기 · 데이터세트로 인용](usage/03-search.md#32-1-통계kosis--표-찾기--수치-보기--데이터세트로-인용) · [여러 DB 를 한 번에(병렬 + 중복 병합)](usage/03-search.md#33-여러-db-를-한-번에병렬--중복-병합) · [DOI 즉시 서지화](usage/03-search.md#34-doi-즉시-서지화) · [ISBN으로 단행본 추가](usage/03-search.md#35-isbn으로-단행본-추가) · [고급 검색(다중 조건)](usage/03-search.md#36-고급-검색다중-조건) · [페이지네이션](usage/03-search.md#37-페이지네이션) · [내 서지 전문검색(FTS)](usage/03-search.md#38-내-서지-전문검색fts) · [검색 결과에서 더 하는 일](usage/03-search.md#39-검색-결과에서-더-하는-일) · [검색 결과 → 내 서지/컬렉션 보관](usage/03-search.md#310-검색-결과--내-서지컬렉션-보관) · [파일 가져오기](usage/03-search.md#311-파일-가져오기) · [탐색기에서 파일 드래그로 추가](usage/03-search.md#312-탐색기에서-파일-드래그로-추가) · [인용문 붙여넣기 파싱](usage/03-search.md#313-인용문-붙여넣기-파싱) · [내보내기](usage/03-search.md#314-내보내기)
 
 ## [4. 본문 인용 삽입·재서식](usage/04-cite.md)
 
@@ -32,7 +32,7 @@
 
 ## [7. 원문 확보·PDF 뷰어](usage/07-fulltext-pdf.md)
 
-[OA 원문 자동 확보](usage/07-fulltext-pdf.md#71-oa-원문-자동-확보) · [일괄 확보 + 브리핑](usage/07-fulltext-pdf.md#72-일괄-확보--브리핑) · [구독 DB 감지 → 도서관 교외접속 경유](usage/07-fulltext-pdf.md#73-구독-db-감지--도서관-교외접속-경유) · [다중 제공처(RISS) · 학위논문 자동 확보](usage/07-fulltext-pdf.md#74-다중-제공처riss--학위논문-자동-확보) · [원문 URL 직접 붙여넣기](usage/07-fulltext-pdf.md#75-원문-url-직접-붙여넣기) · [다운로드 폴더 감시 → 자동 첨부](usage/07-fulltext-pdf.md#76-다운로드-폴더-감시--자동-첨부) · [인앱 PDF 뷰어와 주석](usage/07-fulltext-pdf.md#77-인앱-pdf-뷰어와-주석) · [PDF 창 '대화' 탭](usage/07-fulltext-pdf.md#78-pdf-창-대화-탭)
+[OA 원문 자동 확보](usage/07-fulltext-pdf.md#71-oa-원문-자동-확보) · [일괄 확보 + 브리핑](usage/07-fulltext-pdf.md#72-일괄-확보--브리핑) · [구독 DB 감지 → 도서관 교외접속 경유](usage/07-fulltext-pdf.md#73-구독-db-감지--도서관-교외접속-경유) · [다중 제공처(RISS) · 학위논문](usage/07-fulltext-pdf.md#74-다중-제공처riss--학위논문) · [원문 URL 직접 붙여넣기](usage/07-fulltext-pdf.md#75-원문-url-직접-붙여넣기) · [다운로드 폴더 감시 → 자동 첨부](usage/07-fulltext-pdf.md#76-다운로드-폴더-감시--자동-첨부) · [인앱 PDF 뷰어와 주석](usage/07-fulltext-pdf.md#77-인앱-pdf-뷰어와-주석) · [PDF 창 '대화' 탭](usage/07-fulltext-pdf.md#78-pdf-창-대화-탭)
 
 ## [8. AI 기능](usage/08-ai.md)
 
