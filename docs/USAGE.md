@@ -1,53 +1,18 @@
 # Ibis 사용 설명서
 
-설치부터 인용까지, 장별로 나눠 두었습니다. 막히는 곳이 있으면 [자주 묻는 질문](FAQ.md)을 먼저 보세요.
+| | |
+|---|---|
+| [1. 시작하기](usage/01-start.md) | [설치](usage/01-start.md#설치) · [첫 실행](usage/01-start.md#첫-실행) · [화면](usage/01-start.md#화면) · [단축키](usage/01-start.md#단축키) · [창 닫기와 종료](usage/01-start.md#창-닫기와-종료) |
+| [2. 찾아서 담기](usage/02-find.md) | [학술 문헌](usage/02-find.md#학술-문헌) · [법·정책 자료](usage/02-find.md#법정책-자료) · [통계](usage/02-find.md#통계) · [서재에 담기](usage/02-find.md#서재에-담기) · [DOI · ISBN · 주소로 추가](usage/02-find.md#doi--isbn--주소로-추가) · [파일 가져오기](usage/02-find.md#파일-가져오기) |
+| [3. 서재 정리](usage/03-library.md) | [컬렉션](usage/03-library.md#컬렉션) · [서지 편집](usage/03-library.md#서지-편집) · [태그](usage/03-library.md#태그) · [중복](usage/03-library.md#중복) · [첨부 파일](usage/03-library.md#첨부-파일) · [내보내기](usage/03-library.md#내보내기) · [휴지통](usage/03-library.md#휴지통) |
+| [4. 원문 받기](usage/04-fulltext.md) | [무료 원문](usage/04-fulltext.md#무료-원문) · [도서관 경유](usage/04-fulltext.md#도서관-경유) · [도서관에서 찾기](usage/04-fulltext.md#도서관에서-찾기) · [학위논문](usage/04-fulltext.md#학위논문) · [받은 PDF 붙이기](usage/04-fulltext.md#받은-pdf-붙이기) |
+| [5. 읽고 묻기](usage/05-read.md) | [형광펜 · 밑줄 · 메모](usage/05-read.md#형광펜--밑줄--메모) · [본문에서 찾기](usage/05-read.md#본문에서-찾기) · [AI 대화](usage/05-read.md#ai-대화) · [AI 리서치 노트](usage/05-read.md#ai-리서치-노트) · [스캔한 PDF](usage/05-read.md#스캔한-pdf) |
+| [6. 관계 보기](usage/06-relations.md) | [인용 관계](usage/06-relations.md#인용-관계) · [서재에 없는 문헌](usage/06-relations.md#서재에-없는-문헌) · [태그 관계](usage/06-relations.md#태그-관계) |
+| [7. 원고에 인용하기](usage/07-cite.md) | [애드온 설치](usage/07-cite.md#애드온-설치) · [인용 넣기](usage/07-cite.md#인용-넣기) · [인용 모양](usage/07-cite.md#인용-모양) · [작업창](usage/07-cite.md#작업창) · [참고문헌](usage/07-cite.md#참고문헌) · [제출용 사본](usage/07-cite.md#제출용-사본) |
+| [8. 인용 스타일](usage/08-styles.md) | [기본 양식](usage/08-styles.md#기본-양식) · [학회 양식](usage/08-styles.md#학회-양식) · [고쳐 쓰기](usage/08-styles.md#고쳐-쓰기) · [주고받기](usage/08-styles.md#주고받기) |
+| [9. 나누고 맞추기](usage/09-share.md) | [내 다른 PC와 맞추기](usage/09-share.md#내-다른-pc와-맞추기) · [동료와 함께 쓰기](usage/09-share.md#동료와-함께-쓰기) · [파일로 건네기](usage/09-share.md#파일로-건네기) |
+| [10. 설정](usage/10-settings.md) | [서재 폴더](usage/10-settings.md#서재-폴더) · [백업](usage/10-settings.md#백업) · [AI](usage/10-settings.md#ai) · [에이전트](usage/10-settings.md#에이전트) · [데이터가 있는 곳](usage/10-settings.md#데이터가-있는-곳) · [문제 보고](usage/10-settings.md#문제-보고) |
 
-- 표기: `⚙설정` · `파일`·`편집` 같은 메뉴 이름 · `새 문헌 추가` 는 화면의 실제 라벨입니다.
-- 좌측 세로 아이콘 줄 = **레일**.
-- 판마다 달라진 점은 [변경 이력](../CHANGELOG.md)에 있습니다.
+막히면 [자주 묻는 질문](FAQ.md)을, 달라진 점은 [변경 이력](../CHANGELOG.md)을 보세요.
 
-## [1. 시작하기 — 설치·실행·화면](usage/01-start.md)
-
-[요구 환경](usage/01-start.md#11-요구-환경) · [설치](usage/01-start.md#12-설치) · [최초 실행 온보딩](usage/01-start.md#13-최초-실행-온보딩) · [화면 구성](usage/01-start.md#14-화면-구성) · [최소화·트레이·종료](usage/01-start.md#15-최소화트레이종료)
-
-## [2. 한글·Word 애드온 — 문서 안에서 인용하기](usage/02-addons.md)
-
-[설치하고 열기](usage/02-addons.md#21-설치하고-열기) · [한글 작업창](usage/02-addons.md#22-한글-작업창) · [Word 애드인 (베타)](usage/02-addons.md#23-word-애드인-베타) · [Ibis 본체는 무엇을 하나](usage/02-addons.md#24-ibis-본체는-무엇을-하나) · [Ibis 가 꺼져 있을 때](usage/02-addons.md#25-ibis-가-꺼져-있을-때)
-
-## [3. 문헌 검색·수집](usage/03-search.md)
-
-[찾기 줄](usage/03-search.md#31-찾기-줄) · [검색 소스](usage/03-search.md#32-검색-소스) · [통계(KOSIS) — 표 찾기 · 수치 보기 · 데이터세트로 인용](usage/03-search.md#32-1-통계kosis--표-찾기--수치-보기--데이터세트로-인용) · [여러 DB 를 한 번에(병렬 + 중복 병합)](usage/03-search.md#33-여러-db-를-한-번에병렬--중복-병합) · [DOI 즉시 서지화](usage/03-search.md#34-doi-즉시-서지화) · [ISBN으로 단행본 추가](usage/03-search.md#35-isbn으로-단행본-추가) · [고급 검색(다중 조건)](usage/03-search.md#36-고급-검색다중-조건) · [페이지네이션](usage/03-search.md#37-페이지네이션) · [내 서지 전문검색(FTS)](usage/03-search.md#38-내-서지-전문검색fts) · [검색 결과에서 더 하는 일](usage/03-search.md#39-검색-결과에서-더-하는-일) · [검색 결과 → 내 서지/컬렉션 보관](usage/03-search.md#310-검색-결과--내-서지컬렉션-보관) · [파일 가져오기](usage/03-search.md#311-파일-가져오기) · [탐색기에서 파일 드래그로 추가](usage/03-search.md#312-탐색기에서-파일-드래그로-추가) · [인용문 붙여넣기 파싱](usage/03-search.md#313-인용문-붙여넣기-파싱) · [내보내기](usage/03-search.md#314-내보내기)
-
-## [4. 본문 인용 삽입·재서식](usage/04-cite.md)
-
-[인용 넣기 — 형식·쪽](usage/04-cite.md#41-인용-넣기--형식쪽) · [인용 편집·관리 — 문서의 인용을 한눈에](usage/04-cite.md#42-인용-편집관리--문서의-인용을-한눈에) · [병렬 인용 — 여러 문헌을 한 괄호로](usage/04-cite.md#43-병렬-인용--여러-문헌을-한-괄호로) · [인접 인용 자동 병합](usage/04-cite.md#44-인접-인용-자동-병합) · [전체 갱신 — [참고문헌 만들기·갱신]](usage/04-cite.md#45-전체-갱신--참고문헌-만들기갱신) · [직접 고친 인용 보호](usage/04-cite.md#46-직접-고친-인용-보호) · [원고 이어받기 — 평문 인용을 누름틀로](usage/04-cite.md#47-원고-이어받기--평문-인용을-누름틀로) · [제출용 사본 만들기 — 누름틀을 벗긴 평문](usage/04-cite.md#48-제출용-사본-만들기--누름틀을-벗긴-평문) · [연도 접미사 a/b](usage/04-cite.md#49-연도-접미사-ab) · [문서별 인용 스타일](usage/04-cite.md#410-문서별-인용-스타일) · [문서 데이터의 강건성(UUID·docstore)](usage/04-cite.md#411-문서-데이터의-강건성uuiddocstore)
-
-## [5. 참고문헌·인용 스타일](usage/05-styles.md)
-
-[내장 엔진 스타일 6종](usage/05-styles.md#51-내장-엔진-스타일-6종) · [참고문헌 재구축 결과](usage/05-styles.md#52-참고문헌-재구축-결과) · [참고문헌은 '보이지 않는 표' 안에 있습니다](usage/05-styles.md#53-참고문헌은-보이지-않는-표-안에-있습니다) · [스타일 관리](usage/05-styles.md#54-스타일-관리) · [편집 화면의 설정](usage/05-styles.md#55-편집-화면의-설정) · [둥근 따옴표 자동 정규화](usage/05-styles.md#56-둥근-따옴표-자동-정규화) · [국문 영문 병기](usage/05-styles.md#57-국문-영문-병기) · [미리보기](usage/05-styles.md#58-미리보기) · [학회 양식](usage/05-styles.md#59-학회-양식)
-
-## [6. 서지 관리](usage/06-library.md)
-
-[마스터 서재(전체 서지)](usage/06-library.md#61-마스터-서재전체-서지) · [컬렉션(계층·색·드래그앤드롭)](usage/06-library.md#62-컬렉션계층색드래그앤드롭) · [스마트 컬렉션(조건 저장)](usage/06-library.md#63-스마트-컬렉션조건-저장) · [태그](usage/06-library.md#64-태그) · [태그 그래프 뷰](usage/06-library.md#65-태그-그래프-뷰) · [태그 이름 변경·병합 / AI 태그 정리](usage/06-library.md#66-태그-이름-변경병합--ai-태그-정리) · [즐겨찾기 · 최근 추가 · 미분류 · 휴지통](usage/06-library.md#67-즐겨찾기--최근-추가--미분류--휴지통) · [서지 직접 추가](usage/06-library.md#68-서지-직접-추가) · [중복 정리 · 첨부 관리 · 정렬](usage/06-library.md#69-중복-정리--첨부-관리--정렬) · [컬렉션 공유](usage/06-library.md#610-컬렉션-공유) · [서지 병합 — 원서와 번역서를 한 건으로](usage/06-library.md#611-서지-병합--원서와-번역서를-한-건으로)
-
-## [7. 원문 확보·PDF 뷰어](usage/07-fulltext-pdf.md)
-
-[OA 원문 자동 확보](usage/07-fulltext-pdf.md#71-oa-원문-자동-확보) · [일괄 확보 + 브리핑](usage/07-fulltext-pdf.md#72-일괄-확보--브리핑) · [구독 DB 감지 → 도서관 교외접속 경유](usage/07-fulltext-pdf.md#73-구독-db-감지--도서관-교외접속-경유) · [다중 제공처(RISS) · 학위논문](usage/07-fulltext-pdf.md#74-다중-제공처riss--학위논문) · [원문 URL 직접 붙여넣기](usage/07-fulltext-pdf.md#75-원문-url-직접-붙여넣기) · [다운로드 폴더 감시 → 자동 첨부](usage/07-fulltext-pdf.md#76-다운로드-폴더-감시--자동-첨부) · [인앱 PDF 뷰어와 주석](usage/07-fulltext-pdf.md#77-인앱-pdf-뷰어와-주석) · [PDF 창 '대화' 탭](usage/07-fulltext-pdf.md#78-pdf-창-대화-탭)
-
-## [8. AI 기능](usage/08-ai.md)
-
-[AI 문헌 요약](usage/08-ai.md#81-ai-문헌-요약) · [서지정보 AI 채우기](usage/08-ai.md#82-서지정보-ai-채우기) · [AI 태그 정리](usage/08-ai.md#83-ai-태그-정리) · [AI 제공자·모델·폴백](usage/08-ai.md#84-ai-제공자모델폴백) · [AI 에이전트 연결 (MCP)](usage/08-ai.md#85-ai-에이전트-연결-mcp)
-
-## [9. 설정·API 키](usage/09-settings.md)
-
-[API 키·이메일 발급](usage/09-settings.md#91-api-키이메일-발급) · [저장된 키 삭제 — '지움'](usage/09-settings.md#92-저장된-키-삭제--지움) · [AI 제공자 설정](usage/09-settings.md#93-ai-제공자-설정) · [도서관 교외접속(프록시) 경유 설정](usage/09-settings.md#94-도서관-교외접속프록시-경유-설정) · [데이터·비밀정보 저장 위치](usage/09-settings.md#95-데이터비밀정보-저장-위치) · [서재 위치·클라우드 폴더 동기화](usage/09-settings.md#96-서재-위치클라우드-폴더-동기화) · [테마 · 글꼴 · 항상 위 고정](usage/09-settings.md#97-테마--글꼴--항상-위-고정) · [온보딩을 건너뛰었다면](usage/09-settings.md#98-온보딩을-건너뛰었다면) · [도움말 › Ibis 정보 — 버전·저작권·라이선스](usage/09-settings.md#99-도움말--ibis-정보--버전저작권라이선스)
-
-## 자주 묻는 요약
-
-- **API 키 없이 쓸 수 있나요?** — 예. 학술 DB 9종과 법·정책 5갈래 모두 내장 키로 동작하고, 인용 삽입·서지 관리·스타일도 모두 됩니다.
-- **여러 PC 에서 같은 서지를?** — 서재 폴더를 클라우드로 지정하고 다른 PC 에서 '열기'. 단 API 키·테마·글꼴·AI 설정은 PC 마다 따로.
-- **구독 DB 원문을 앱이 받아주나요?** — 아니요. 도서관 경유로 브라우저에 열어주기만 하고 다운로드는 사용자가 직접(받은 PDF 는 폴더 감시로 자동 첨부).
-- **인앱 PDF 뷰어·주석은?** — 있습니다. 첨부 클릭 → 앱 안 뷰어, 형광펜·밑줄·메모(사이드카 동기화, '주석 검색'으로 전체 검색).
-- **읽는 논문에 대해 AI 에게 물어볼 수 있나요?** — 예. PDF 창의 **'대화' 탭**이 그 논문 한 편만을 근거로 답하고, 답 속 `(p.쪽)` 을 누르면 근거 자리로 갑니다. 지난 대화는 그 PDF 에 남고, 남길 답은 [보관] 할 수 있습니다([7.8](usage/07-fulltext-pdf.md#78-pdf-창-대화-탭)).
-- **AI 요약을 다시 돌리면 내 메모가 지워지나요?** — 아니요. 'AI 요약' 섹션과 직전 AI 태그·키워드만 교체하고 사용자 메모·수동 태그는 보존.
-- **한글·Word 없이 쓸 수 있나요?** — 예. 검색·원문 확보·PDF 뷰어·AI·그래프·서지 관리가 모두 동작하고, 본문 인용(애드온)만 쓸 수 없습니다.
+화면 속 국문 문헌과 AI의 답은 보기로 지은 것입니다. 통계는 KOSIS의 실제 결과입니다.
