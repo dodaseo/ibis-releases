@@ -77,7 +77,7 @@
 <!-- DL-STATS:START -->
 <!-- 이 블록은 .github/workflows/dl-stats.yml 이 매일 생성합니다. 직접 고치지 마세요. -->
 
-최신 기록 **2026-12-26** · 누적 합계 **1777건** (설치 152 · zip 315)
+최신 기록 **2026-12-27** · 누적 합계 **1797건** (설치 155 · zip 318)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats/downloads-dark.svg">
