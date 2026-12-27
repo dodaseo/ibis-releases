@@ -10,7 +10,7 @@
 
 [![Windows용 내려받기](https://img.shields.io/badge/Windows%EC%9A%A9%20%EB%82%B4%EB%A0%A4%EB%B0%9B%EA%B8%B0-setup.exe-7a7434?style=for-the-badge)](https://github.com/dodaseo/ibis-releases/releases/latest)
 
-[홈페이지](https://ibis.dodaseo.cc) · [사용 설명서](docs/USAGE.md) · [자주 묻는 질문](docs/FAQ.md) · [변경 이력](CHANGELOG.md)
+[홈페이지](https://ibis.dodaseo.cc) · [사용 설명서](https://ibis.dodaseo.cc/guide/) · [자주 묻는 질문](https://ibis.dodaseo.cc/faq/) · [변경 이력](CHANGELOG.md)
 
 <img src="docs/images/film-find.webp" width="860" alt="검색어를 넣어 여러 데이터베이스에서 논문을 찾고 서재에 담는 화면">
 
