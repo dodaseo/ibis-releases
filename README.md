@@ -20,7 +20,7 @@
 
 학술 논문, 법령, 통계를 한자리에서 찾아 담습니다.
 
-`KCI` `ScienceON` `국립중앙도서관` `OpenAlex` `Crossref` `ERIC` `PubMed` `arXiv` `Semantic Scholar` `법제처` `국회도서관` `KOSIS`
+`KCI` `ScienceON` `국립중앙도서관` `NKIS` `OpenAlex` `Crossref` `ERIC` `PubMed` `arXiv` `Semantic Scholar` `법제처` `국회도서관` `KOSIS`
 
 ## 읽고 묻기
 
